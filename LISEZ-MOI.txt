@@ -1,0 +1,8 @@
+MISE EN LIGNE (Cloudflare Pages)
+1. Sur github.com : créez un dépôt et téléversez tous les fichiers de ce dossier à la racine.
+2. Cloudflare > Workers & Pages > Créer > Pages > Connecter à Git. Pas de commande de build ; dossier de sortie : /
+3. Cloudflare > Stockage > D1 : créez une base "linkmarket".
+4. Projet Pages > Paramètres > Liaisons : ajoutez D1, nom de variable DB, base linkmarket.
+5. Paramètres > Variables et secrets : ajoutez le secret ADMIN_PASSWORD (12 caractères minimum, unique).
+6. Relancez le déploiement. Gestion : https://votre-site/admin.html
+Les 22 produits sont créés automatiquement à la première visite.
